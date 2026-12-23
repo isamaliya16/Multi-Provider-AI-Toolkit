@@ -1,0 +1,14 @@
+# Secrets - NEVER commit these
+.env
+.env.example
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Generated files you do not need in Git
+generated/*
+!generated/.gitkeep
+!generated/README.md

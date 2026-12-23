@@ -1,0 +1,12 @@
+streamlit
+pydantic
+python-dotenv
+openai
+google-genai
+tiktoken
+requests
+pandas
+pillow
+matplotlib
+jupyter
+nbformat
