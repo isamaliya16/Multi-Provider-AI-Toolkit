@@ -1,0 +1,11 @@
+#,question,correct answer,answerable from the notes? (yes/no)
+1,What is the primary goal of machine learning?,To find patterns in data,
+2,Which type of learning uses labeled data?,Supervised learning,
+3,What is an example of unsupervised learning?,Clustering customers,
+4,"In reinforcement learning, what does an agent receive as feedback?",Rewards and penalties,
+5,What is overfitting in machine learning?,Memorizing examples,
+6,How can you check the effectiveness of a machine learning model?,By splitting data into training and test sets,
+7,What can improve model results more than changing the algorithm?,Cleaning the data,
+8,Why are features important in machine learning?,They are the input columns used by the model.,
+9,What can often outperform a complex model according to the notes?,A simple model with clean data,
+10,What are the three main types of machine learning?,"Supervised learning, unsupervised learning, reinforcement learning",

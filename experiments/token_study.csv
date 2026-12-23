@@ -1,0 +1,6 @@
+text type,characters,tiktoken tokens,characters per token,openai reported tokens,gemini reported tokens,groq reported tokens
+English,55,8,6.88,15,9,79
+Hindi,57,17,3.35,24,16,88
+Gujarati,53,18,2.94,25,20,89
+Code,48,20,2.4,27,24,91
+Emoji,9,10,0.9,17,9,81

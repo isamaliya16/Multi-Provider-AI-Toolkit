@@ -1,0 +1,10 @@
+file,vendor,invoice_number,date,currency,item,quantity,unit_price,amount,subtotal,tax,total
+invoice_1.png,Sunrise Stationery Pvt Ltd,INV-2026-001,2026-11-05,INR,Notebook A4,10.0,45.0,450.0,1290.0,232.2,1522.2
+invoice_1.png,Sunrise Stationery Pvt Ltd,INV-2026-001,2026-11-05,INR,Gel Pen Box,5.0,120.0,600.0,1290.0,232.2,1522.2
+invoice_1.png,Sunrise Stationery Pvt Ltd,INV-2026-001,2026-11-05,INR,Sticky Notes,4.0,60.0,240.0,1290.0,232.2,1522.2
+invoice_2.png,GreenLeaf Cafe,GL-4821,2026-10-18,INR,Cappuccino,3.0,150.0,450.0,1050.0,52.5,1102.5
+invoice_2.png,GreenLeaf Cafe,GL-4821,2026-10-18,INR,Veg Sandwich,2.0,180.0,360.0,1050.0,52.5,1102.5
+invoice_2.png,GreenLeaf Cafe,GL-4821,2026-10-18,INR,Brownie,2.0,120.0,240.0,1050.0,52.5,1102.5
+invoice_3.png,TechNest Computers,TN/778,2026-09-30,USD,USB Keyboard,2.0,15.5,31.0,67.5,5.4,72.9
+invoice_3.png,TechNest Computers,TN/778,2026-09-30,USD,Optical Mouse,2.0,9.25,18.5,67.5,5.4,72.9
+invoice_3.png,TechNest Computers,TN/778,2026-09-30,USD,HDMI Cable,3.0,6.0,18.0,67.5,5.4,72.9

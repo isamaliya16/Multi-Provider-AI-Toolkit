@@ -1,0 +1,11 @@
+message,sentiment,reply 1,reply 2,reply 3
+Hey! Are we still meeting for lunch tomorrow?,positive,"Yes, definitely! Looking forward to it.",Absolutely! What time do you want to meet?,For sure! Can't wait to catch up!
+"Bro, I forgot my charger at your place. Can you bring it?",positive,"No problem, I got you!","Sure thing, I’ll bring it over later.","Haha, classic! I’ll make sure to grab it for you."
+"I am so sorry, I will be 20 minutes late.",negative,No worries at all! Drive safe!,It's all good! Just see you when you get here.,Thanks for the heads up! I’ll be here.
+"Kal exam hai, notes bhej do please",positive,Sure! I'll send them over right now.,"No problem, I'll share them shortly.",Got it! You’ll have the notes in a sec.
+Congratulations on your new job! So proud of you!,positive,Thank you so much! It means a lot to me!,I really appreciate it! Can't wait to celebrate together!,Thanks! I'm excited for this new chapter!
+Why did you not reply to my message yesterday?,neutral,"Hey! Sorry about that, I got busy. What's up?",Oops! I missed it. What did you need?,My bad! I didn’t see it. How can I help?
+Can you send me the project file by tonight?,neutral,"Sure, I'll get that to you by tonight!",No problem! I'll send it over later.,"Got it! You’ll have it by tonight, promise."
+"Happy birthday! Party at 7 pm, do not be late :)",positive,Thanks! I'm excited for the party!,Can't wait to celebrate! See you at 7!,Thanks for the invite! I'll be there!
+"Mausi ki tabiyat theek nahi hai, mummy hospital gayi hain",negative,I'm really sorry to hear that. Is there anything I can do to help?,Hope she feels better soon. Let me know if you need someone to talk to.,Sending positive thoughts your way. Take care of yourself and your family.
+The wifi is down again. Please call the technician.,negative,"Ugh, that's so annoying! I'll call the technician right away.",Got it! Let me make that call for you.,"Hang tight, I’ll reach out to the technician now!"

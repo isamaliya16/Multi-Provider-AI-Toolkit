@@ -1,0 +1,16 @@
+provider,prompt,latency (s)
+openai,Say hello in one sentence.,1.12
+openai,What is 12 x 12?,1.29
+openai,Name three Indian rivers.,1.6
+openai,Give one tip for studying.,1.6
+openai,What is the capital of Gujarat?,1.36
+gemini,Say hello in one sentence.,1.35
+gemini,What is 12 x 12?,9.6
+gemini,Name three Indian rivers.,10.72
+gemini,Give one tip for studying.,1.33
+gemini,What is the capital of Gujarat?,7.61
+groq,Say hello in one sentence.,0.48
+groq,What is 12 x 12?,0.35
+groq,Name three Indian rivers.,0.45
+groq,Give one tip for studying.,0.65
+groq,What is the capital of Gujarat?,0.46

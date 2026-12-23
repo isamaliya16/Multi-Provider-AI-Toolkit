@@ -1,0 +1,4 @@
+provider,attempt 1,attempt 2,attempt 3,failed
+openai,16,4,0,0
+gemini,16,0,0,4
+groq,20,0,0,0

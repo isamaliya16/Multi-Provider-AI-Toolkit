@@ -1,0 +1,4 @@
+provider,calls,avg_latency_s,total_cost_usd,success_rate,avg_retries,valid_json_rate
+gemini,144,4.3041,0.0305,0.9028,0.0,1.0
+groq,67,1.6082,0.0103,0.9254,0.0,1.0
+openai,257,2.202,0.0795,0.9261,0.0195,0.918

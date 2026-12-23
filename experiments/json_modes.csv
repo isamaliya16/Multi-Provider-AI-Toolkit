@@ -1,0 +1,4 @@
+provider,mode,runs,api errors,parse success %,schema-valid %
+mock,prompt-only,20,0,100,100
+mock,json_mode,20,0,100,100
+mock,gemini-native-schema,20,0,100,100

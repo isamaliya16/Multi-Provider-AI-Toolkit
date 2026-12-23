@@ -1,0 +1,11 @@
+message,label,confidence,reasons
+Hey! Are we still meeting for lunch tomorrow?,neutral,0.8,"The message is a question about a meeting, showing no strong positive or negative sentiment."
+"Bro, I forgot my charger at your place. Can you bring it?",neutral,0.8,The message is a simple request without emotional language.; No positive or negative sentiment expressed.
+"I am so sorry, I will be 20 minutes late.",negative,0.8,Apologetic tone indicates regret; Expressing lateness implies a negative impact on the situation
+"Kal exam hai, notes bhej do please",neutral,0.8,"The message is a request for notes for an upcoming exam, showing a need for assistance rather than expressing a clear emotional sentiment."
+Congratulations on your new job! So proud of you!,positive,0.95,Expresses congratulations; Shows pride and admiration; Positive achievement being acknowledged
+Why did you not reply to my message yesterday?,neutral,0.7,The message is a question without any emotional tone.; It shows curiosity rather than expressing a positive or negative sentiment.
+Can you send me the project file by tonight?,neutral,0.9,Request for a file; No emotional language present; Objective and straightforward inquiry
+"Happy birthday! Party at 7 pm, do not be late :)",positive,0.95,Birthday wishes indicate happiness; Party invitation shows excitement; The smiley emoji adds a cheerful tone
+"Mausi ki tabiyat theek nahi hai, mummy hospital gayi hain",negative,0.9,Mention of illness; Hospital visit indicates seriousness; Conveys concern and worry
+The wifi is down again. Please call the technician.,negative,0.85,Expresses frustration about the wifi issue; Indicates a need for assistance; Implies inconvenience caused by the problem

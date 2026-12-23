@@ -1,0 +1,9 @@
+Feature,Gemini,Groq,OpenAI (optional)
+Message format,"FILL (source, date)","FILL (source, date)","FILL (source, date)"
+Free tier,"FILL (source, date)","FILL (source, date)","FILL (source, date)"
+Speed,"FILL (source, date)","FILL (source, date)","FILL (source, date)"
+JSON support,"FILL (source, date)","FILL (source, date)","FILL (source, date)"
+Vision,"FILL (source, date)","FILL (source, date)","FILL (source, date)"
+Image generation,"FILL (source, date)","FILL (source, date)","FILL (source, date)"
+Price per 1M input tokens (USD),"FILL (source, date)","FILL (source, date)","FILL (source, date)"
+Price per 1M output tokens (USD),"FILL (source, date)","FILL (source, date)","FILL (source, date)"
