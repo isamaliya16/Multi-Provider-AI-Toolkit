@@ -1,0 +1,89 @@
+{
+  "invoice_1.png": {
+    "vendor": "Sunrise Stationery Pvt Ltd",
+    "invoice_number": "INV-2026-001",
+    "date": "2026-11-05",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Notebook A4",
+        "quantity": 10,
+        "unit_price": 45.0,
+        "amount": 450.0
+      },
+      {
+        "description": "Gel Pen Box",
+        "quantity": 5,
+        "unit_price": 120.0,
+        "amount": 600.0
+      },
+      {
+        "description": "Sticky Notes",
+        "quantity": 4,
+        "unit_price": 60.0,
+        "amount": 240.0
+      }
+    ],
+    "subtotal": 1290.0,
+    "tax": 232.2,
+    "total": 1522.2
+  },
+  "invoice_2.png": {
+    "vendor": "GreenLeaf Cafe",
+    "invoice_number": "GL-4821",
+    "date": "2026-10-18",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Cappuccino",
+        "quantity": 3,
+        "unit_price": 150.0,
+        "amount": 450.0
+      },
+      {
+        "description": "Veg Sandwich",
+        "quantity": 2,
+        "unit_price": 180.0,
+        "amount": 360.0
+      },
+      {
+        "description": "Brownie",
+        "quantity": 2,
+        "unit_price": 120.0,
+        "amount": 240.0
+      }
+    ],
+    "subtotal": 1050.0,
+    "tax": 52.5,
+    "total": 1102.5
+  },
+  "invoice_3.png": {
+    "vendor": "TechNest Computers",
+    "invoice_number": "TN/778",
+    "date": "2026-09-30",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "USB Keyboard",
+        "quantity": 2,
+        "unit_price": 15.5,
+        "amount": 31.0
+      },
+      {
+        "description": "Optical Mouse",
+        "quantity": 2,
+        "unit_price": 9.25,
+        "amount": 18.5
+      },
+      {
+        "description": "HDMI Cable",
+        "quantity": 3,
+        "unit_price": 6.0,
+        "amount": 18.0
+      }
+    ],
+    "subtotal": 67.5,
+    "tax": 5.4,
+    "total": 72.9
+  }
+}
