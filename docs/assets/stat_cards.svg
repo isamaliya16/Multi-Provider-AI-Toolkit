@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="The project in four numbers"><g transform="translate(12,10)">
+  <rect width="280" height="150" rx="14" fill="#FFFFFF" stroke="#D8E1EE" stroke-width="1.5"/>
+  <rect width="280" height="8" rx="4" fill="#FF9F1C"/>
+  <text x="140" y="80" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="62" font-weight="800" fill="#0B1F3A">5</text>
+  <text x="140" y="108" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#143A6B">AI tools</text>
+  <text x="140" y="132" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5B6B82">reply, JSON, quiz, story, invoice</text>
+  <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.15;1" dur="1.2s" begin="0.0s" fill="freeze"/>
+</g><g transform="translate(308,10)">
+  <rect width="280" height="150" rx="14" fill="#FFFFFF" stroke="#D8E1EE" stroke-width="1.5"/>
+  <rect width="280" height="8" rx="4" fill="#FF9F1C"/>
+  <text x="140" y="80" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="62" font-weight="800" fill="#0B1F3A">3</text>
+  <text x="140" y="108" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#143A6B">providers</text>
+  <text x="140" y="132" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5B6B82">OpenAI, Gemini, Groq</text>
+  <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.15;1" dur="1.2s" begin="0.25s" fill="freeze"/>
+</g><g transform="translate(604,10)">
+  <rect width="280" height="150" rx="14" fill="#FFFFFF" stroke="#D8E1EE" stroke-width="1.5"/>
+  <rect width="280" height="8" rx="4" fill="#FF9F1C"/>
+  <text x="140" y="80" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="62" font-weight="800" fill="#0B1F3A">10</text>
+  <text x="140" y="108" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#143A6B">tasks</text>
+  <text x="140" y="132" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5B6B82">tokens to a full app</text>
+  <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.15;1" dur="1.2s" begin="0.5s" fill="freeze"/>
+</g><g transform="translate(900,10)">
+  <rect width="280" height="150" rx="14" fill="#FFFFFF" stroke="#D8E1EE" stroke-width="1.5"/>
+  <rect width="280" height="8" rx="4" fill="#FF9F1C"/>
+  <text x="140" y="80" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="62" font-weight="800" fill="#0B1F3A">20</text>
+  <text x="140" y="108" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#143A6B">runs per test</text>
+  <text x="140" y="132" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5B6B82">JSON modes and retries</text>
+  <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.15;1" dur="1.2s" begin="0.75s" fill="freeze"/>
+</g></svg>
